@@ -19,10 +19,6 @@ Currently pursuing a MSc with a focus on **Quantitative Finance** and **Machine 
     <img src='https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg' height='28'> &nbsp
 </p>
 
-## 📊 **Stats**
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=jacopo-raffaeli&theme=transparent)](https://github.com/anuraghazra/github-readme-stats)
-
 
 
 
